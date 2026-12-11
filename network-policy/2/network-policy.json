@@ -1,0 +1,414 @@
+{
+  "schemaVersion": 1,
+  "revision": 2,
+  "rules": [
+    {
+      "id": "iptv-1",
+      "host": "1hskrdto.rocketcdn.com",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-2",
+      "host": "603c568fccdf5.streamlock.net",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-3",
+      "host": "b01c02nl.mediatriple.net",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-4",
+      "host": "beyaztv-live.daioncdn.net",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-5",
+      "host": "bikanal-live.ercdn.net",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-6",
+      "host": "canli.tgrthaber.com",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-7",
+      "host": "cdn.ekoturk.net",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-8",
+      "host": "ceokzokgtd.erbvr.com",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-9",
+      "host": "ciner.daioncdn.net",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-10",
+      "host": "d39azd0vpxfn6x.cloudfront.net",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-11",
+      "host": "demiroren.daioncdn.net",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-12",
+      "host": "dogus.daioncdn.net",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-13",
+      "host": "duhnet.hipodrom.com",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-14",
+      "host": "edge-e3.evrideo.tv",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-15",
+      "host": "edge2.taksimbilisim.com",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-16",
+      "host": "fa723fc1b171.usw21.playlist.live-video.net",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-17",
+      "host": "fa723fc1b171.usw22.playlist.live-video.net",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-18",
+      "host": "gzttv-live.lg.mncdn.com",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-19",
+      "host": "halktv-live.daioncdn.net",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-20",
+      "host": "hnpsechtsc.turknet.ercdn.net",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-21",
+      "host": "internettv.guventechnology.com",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-22",
+      "host": "kanal7-live.daioncdn.net",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-23",
+      "host": "linear-1068.frequency.stream",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-24",
+      "host": "live-tr-next.spacetoongo.com",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-25",
+      "host": "live.artidijitalmedya.com",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-26",
+      "host": "live.duhnet.tv",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-27",
+      "host": "live.euromediacenter.com",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-28",
+      "host": "livetv.powerapp.com.tr",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-29",
+      "host": "livetv.radyotvonline.net",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-30",
+      "host": "meclistv-live.ercdn.net",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-31",
+      "host": "raw.githubusercontent.com",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-32",
+      "host": "rkhubpaomb.turknet.ercdn.net",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-33",
+      "host": "rmtftbjlne.turknet.ercdn.net",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-34",
+      "host": "rnttwmjcin.turknet.ercdn.net",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-35",
+      "host": "saran-live.ercdn.net",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-36",
+      "host": "stream.ilketv.com.tr",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-37",
+      "host": "stream41.radyotelekom.com.tr",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-38",
+      "host": "trt.daioncdn.net",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-39",
+      "host": "tv-trt1.medya.trt.com.tr",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-40",
+      "host": "tv-trtbelgesel.medya.trt.com.tr",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-41",
+      "host": "tv-trtcocuk.medya.trt.com.tr",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-42",
+      "host": "tv-trtgenc.medya.trt.com.tr",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-43",
+      "host": "tv-trthaber.medya.trt.com.tr",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-44",
+      "host": "tv-trtmuzik.medya.trt.com.tr",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-45",
+      "host": "tv-trtspor1.medya.trt.com.tr",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-46",
+      "host": "tv.ensonhaber.com",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-47",
+      "host": "tv8.daioncdn.net",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-48",
+      "host": "tvnet-live.lg.mncdn.com",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-49",
+      "host": "uycyyuuzyh.turknet.ercdn.net",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-50",
+      "host": "vhxyrsly.rocketcdn.com",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    },
+    {
+      "id": "iptv-51",
+      "host": "yt-proxy-yh8v.onrender.com",
+      "match": "exact",
+      "uses": [
+        "media"
+      ]
+    }
+  ]
+}
